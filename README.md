@@ -1,16 +1,35 @@
 # Assessing Parameter Identifiability in Agent-Based Models with Bayesian Amortized Inference
 
-## Contents
+## Overview
+
+This repository contains the replication materials for the paper *Assessing Parameter Identifiability in Agent-Based Models with Bayesian Amortized Inference*, published in the Journal of Artificial Societies and Social Simulation (JASSS).
+
+The study develops a simulation-based inference workflow using conditional invertible neural networks (cINNs) and neural summary networks to estimate model parameters, assess parameter identifiability, and support model validation via simulation-based calibration.
+
+The workflow is implemented in Python using BayesFlow and Keras and illustrated through two agent-based models:
+
+- A modified bounded confidence model of opinion dynamics.
+- A susceptible–infected–recovered (SIR) model of epidemic dynamics.
+
+## Repository Contents
 
 - **Jupyter notebooks**  
-  Two Jupyter (IPython) notebooks implementing the two toy models, along with the complete BayesFlow estimation pipeline, including simulation-based calibration (SBC) and parameter recoverability tests.
+  Model implementations and end-to-end Bayesian estimation pipelines, including neural network training, parameter recoverability tests, simulation-based calibration (SBC), and predictive checks.
 
 - **Synthetic datasets and posterior estimates**  
-  - Four `.csv` files containing synthetic datasets, treated as empirical observations from four distinct opinion distributions observed in online communities (Figure 4, bounded confidence toy model).  
-  - Corresponding `.csv` files containing the estimated posterior distributions for each dataset (Figure 5, bounded confidence toy model).
+  CSV files containing four synthetic opinion distributions used as empirical-like observations (Figure 4), together with their corresponding estimated posterior distributions (Figure 5).
 
-- **Trained model weights**  
-  Serialized `.pkl` files containing the trained weights for all network architectures used in the two toy models, including both summary networks and cINNs.
+- **Trained neural network weights**  
+  Serialized `.pkl` files containing the trained weights of the conditional invertible neural networks and their associated neural summary networks, enabling posterior inference without retraining.
 
 - **Training diagnostics**  
-  `.csv` files containing time series of training losses across epochs for all estimated models, enabling inspection of convergence and training dynamics.
+  CSV files containing training losses across epochs, enabling inspection of convergence and training dynamics.
+
+- **Supplementary materials**  
+  Additional methodological details, computational experiments, and diagnostic results.
+
+## Citation
+
+Renzini, F. (2026). Assessing Parameter Identifiability in Agent-Based Models with Bayesian Amortized Inference. *Journal of Artificial Societies and Social Simulation*, 29(4), 10.
+
+https://doi.org/10.18564/jasss.6393
