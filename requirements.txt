@@ -1,0 +1,10 @@
+# Python 3.12 recommended
+
+bayesflow>=2.0,<2.1
+keras>=3,<4
+jax
+numpy
+pandas
+matplotlib
+jupyterlab
+ipykernel
