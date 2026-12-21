@@ -41,8 +41,8 @@ Open either notebook and run its cells from top to bottom in a fresh kernel. The
 
 | Path | Description |
 | --- | --- |
-| Bounded_confidence_model | Opinion dynamics simulator, estimation notebook, four synthetic datasets and corresponding posterior samples, trained weights |
-| SIR_model | Compartmental epidemic simulator, two estimation configurations, trained weights and training-loss histories |
+| [Bounded confidence model](Bounded%20Confidence%20Model/) | Opinion dynamics simulator, estimation notebook, four synthetic datasets and corresponding posterior samples, trained weights |
+| [SIR model](SIR%20Model/) | Compartmental epidemic simulator, two estimation configurations, trained weights and training-loss histories |
 | [SM_JASSS_FR.pdf](SM_JASSS_FR.pdf) | Supplementary materials |
 | [requirements.txt](requirements.txt) | Python dependencies |
 | [license.txt](license.txt) | MIT license |
